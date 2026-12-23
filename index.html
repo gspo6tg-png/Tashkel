@@ -1,0 +1,86 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>تشكيل | متجر الخطوط العربية</title>
+<style>
+@font-face{font-family:J;src:url(assets/0994b6daa11de368.ttf)}
+:root{--m:#a52d38;--d:#741c27;--g:#e6be80;--c:#fff6e8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--m);color:var(--c);font-family:J,Tahoma,sans-serif;line-height:1.9}
+nav{position:sticky;top:0;z-index:5;background:var(--d);display:flex;gap:16px;align-items:center;padding:8px 5%;flex-wrap:wrap}
+nav b{font-size:1.7rem;color:var(--g);margin-inline-end:auto}a{color:var(--g);text-decoration:none}
+section{padding:56px 6%;max-width:1150px;margin:auto}
+h2{color:var(--g);font-size:2rem;margin:0 0 20px}
+img{max-width:100%;display:block}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:36px;align-items:center}
+.two>img{margin:auto;max-height:640px}
+button,.btn{font:inherit;cursor:pointer;background:var(--g);color:var(--d);border:0;padding:8px 20px;border-radius:40px 40px 4px 4px;display:inline-block}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #fff}
+.letters{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.letters{max-width:640px;margin:auto}.letters button{aspect-ratio:1;border-radius:10px!important;background:none;color:var(--g);border:1px solid #e6be8055;font-size:1.6rem;padding:4px}
+.letters button[aria-pressed=true]{background:var(--g);color:var(--d)}
+#word{height:190px;margin:20px auto;object-fit:contain}
+.sale{border-block:2px solid var(--g);padding:22px 0;display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.sale>button:first-child{background:none;padding:0}.sale img{height:90px}
+#price{display:none;font-size:1.6rem;color:var(--g)}#price.on{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+#pay{display:none;background:var(--d);border-radius:16px;margin-top:28px;padding:24px}#pay.on{display:block}
+label{display:block;margin:14px 0}input[type=email],input[type=file]{width:100%;font:inherit;padding:10px;border-radius:8px;border:0;background:var(--c);color:#222}
+.mc{direction:ltr;display:flex;gap:10px;align-items:center;justify-content:flex-end;font-size:1.4rem;flex-wrap:wrap}
+.mc span{font:bold .8rem sans-serif;border:1px solid var(--g);padding:2px 8px;border-radius:4px}
+#qr{width:220px;background:#fff;padding:8px;border-radius:8px}
+.free{border-bottom:1px solid #e6be8055;padding:14px 0;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.free img{height:58px;object-fit:contain;min-width:0}
+footer{background:var(--d);text-align:center;padding:40px 20px}
+
+@font-face{font-family:N;src:url(assets/049e80bfa44dade0.ttf)}
+.box{background:var(--d);border:1px solid var(--g);border-radius:22px;padding:20px;text-align:center}
+textarea{width:100%;background:none;border:0;border-bottom:1px dashed #e6be8088;color:var(--g);font:56px/1.8 N,serif;text-align:center;resize:vertical}
+.ctl{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}input[type=range]{accent-color:var(--g);vertical-align:middle}
+.socs{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
+.soc{display:flex;gap:14px;align-items:center;min-width:250px;padding:14px 20px;border:1px solid #e6be8077;border-radius:18px;text-align:right;transition:.2s}
+.soc:hover,.soc:focus-visible{background:var(--g);color:var(--d);transform:translateY(-3px)}
+.soc i{font-style:normal;font-size:1.6rem;width:52px;height:52px;display:grid;place-items:center;border-radius:12px;background:var(--g);color:var(--d)}.soc small,.soc b{display:block}
+.tilt{position:relative;margin:auto;width:100%;max-width:420px;transition:transform .15s}.tilt img{width:100%}
+.dot{position:absolute;width:36px;height:36px;padding:0;border-radius:50%!important;border:2px solid #fff;transform:translate(-50%,-50%)}
+.dot.on{background:#fff}figcaption{min-height:5em;text-align:center;background:var(--d);border-radius:12px;padding:12px}
+@media(prefers-reduced-motion:reduce){.tilt{transform:none!important}}
+#add,.free .btn{border-radius:10px;width:104px;height:104px;padding:8px;display:inline-grid;place-content:center;text-align:center;line-height:1.5;flex:none}
+#word{height:90px}.free .buy{width:104px;height:104px;flex:none}
+*,*::before,*::after{border-radius:0!important}
+#fonts button{background:none;color:var(--g);border:1px solid var(--g)}#fonts button[aria-pressed=true]{background:var(--g);color:var(--d)}
+</style></head><body>
+<nav><b>تشكيل</b><a href="#try">التجربة</a><a href="#letters">الحروف</a><a href="#free">الخطوط</a><a href="#story">الحكاية</a><a href="#free">السلة (<span id="n">0</span>)</a></nav>
+<section style="text-align:center"><div><h1 style="color:var(--g)">خطوط عربية من بلاد الرافدين</h1><p>خط مستوحى من العصر العباسي، يوم كانت بغداد وسامراء عاصمتي الحرف والعلم.</p><a class="btn" href="#free">اشترِ الخط</a></div></section>
+<section id="letters"><h2>اضغط على حرف</h2><div class="letters" id="grid"></div><img id="word" alt=""></section>
+<section id="try"><h2>جرّب الخط</h2><div class="box"><div class="ctl" id="fonts" role="group" aria-label="اختر الخط"></div><textarea id="t" rows="2" aria-label="اكتب نصًا للتجربة" placeholder="اكتب هنا"></textarea><div class="ctl"><label>الحجم <input type="range" id="sz" min="24" max="110" value="56"></label><button type="button" data-c="#e6be80">ذهبي</button><button type="button" data-c="#fff6e8">عاجي</button></div></div></section>
+
+<section id="free"><h2>الخطوط</h2><div id="list"></div><form id="pay" method="POST" enctype="multipart/form-data"><h2>الدفع</h2><p>المجموع: 25,000 دينار. حوّل المبلغ بإحدى الطريقتين، ثم أرفق صورة التحويل.</p>
+<div class="mc"><span>MasterCard</span><b id="card">9958634975</b><button type="button" id="copy">نسخ</button></div>
+<h3>زين كاش</h3><img id="qr" alt="باركود زين كاش"><p dir="ltr" style="text-align:right">+964 775 651 1722</p>
+<label>طريقة الدفع<br><input type="radio" name="method" value="MasterCard" checked> ماستركارد <input type="radio" name="method" value="ZainCash"> زين كاش</label>
+<label>بريدك الإلكتروني لاستلام الخط<input type="email" name="email" required></label>
+<label>صورة التحويل<input type="file" name="attachment" accept="image/*" required></label>
+<input type="hidden" name="product" value="MOEALRAWI SWASH - 25000 IQD">
+<button>إرسال الطلب</button><p id="msg" role="status"></p></form></section>
+<section id="story"><h2>المتنبي والملوية</h2><p>من التفاف الملوية أخذ «تشكيل» امتداد الحرف، ومن المتنبي كبرياءه.</p><div class="two"><figure class="tilt"><img id="mut" alt="تمثال المتنبي"><button type="button" class="dot" style="left:50%;top:16%" data-t="أبو الطيب المتنبي: وُلد في الكوفة سنة 915م وتوفي سنة 965م." aria-label="العمامة">+</button><button type="button" class="dot" style="left:42%;top:31%" data-t="«الخيلُ والليلُ والبيداءُ تعرفني، والسيفُ والرمحُ والقرطاسُ والقلمُ»" aria-label="الوجه">+</button><button type="button" class="dot" style="left:52%;top:70%" data-t="لازم سيف الدولة الحمداني في حلب، ومدحه بأشهر قصائده." aria-label="الصدر">+</button><figcaption aria-live="polite">اضغط على النقاط الذهبية</figcaption></figure><figure class="tilt"><img id="mal" alt="المئذنة الملوية"><button type="button" class="dot" style="left:46%;top:7%" data-t="في القمة غرفة أسطوانية تزينها محاريب مدببة." aria-label="القمة">+</button><button type="button" class="dot" style="left:40%;top:44%" data-t="درج خارجي يلتف حول البدن صعودًا حتى القمة، بارتفاع يقارب 52 مترًا." aria-label="الدرج">+</button><button type="button" class="dot" style="left:45%;top:90%" data-t="ترتكز على قاعدة مربعة، وبُنيت بين 848 و851م في عهد المتوكل." aria-label="القاعدة">+</button><figcaption aria-live="polite">اضغط على النقاط الذهبية</figcaption></figure></div></section>
+<footer><h2>تابعنا</h2><div class="socs"><a class="soc" href="https://t.me/alr7wii" target="_blank" rel="noopener"><i>ت</i><span><b>قناة التليكرام</b><small dir="ltr">@alr7wii</small></span></a><a class="soc" href="https://www.instagram.com/moealrawi" target="_blank" rel="noopener"><i>ا</i><span><b>انستغرام</b><small dir="ltr">@moealrawi</small></span></a></div><p>جميع الحقوق محفوظة © محمد الراوي 2026</p></footer>
+<script>
+// ضع بريدك هنا لتصلك الطلبات مع صورة التحويل (عبر formsubmit.co)
+const ORDER_EMAIL="";
+const D={"mut": "assets/b017b56a8ab59df3.webp", "mal": "assets/4c14a57b71d66d81.webp", "qr": "assets/53998eb83108c227.jpg", "hero": "assets/22ceeed5bacce7fb.webp", "name": "assets/04f64692a4d6d0ec.webp", "L": [["أ", "أصالة", "assets/c381a8adf6da7b89.webp"], ["ب", "بغداد", "assets/e8e2b3a87a1f60e1.webp"], ["ت", "تراث", "assets/a7572296d8f99d3e.webp"], ["ث", "ثقافة", "assets/2620d707e8789ad9.webp"], ["ج", "جمال", "assets/21a709931372ef51.webp"], ["ح", "حضارة", "assets/075b712abd37e4ad.webp"], ["خ", "خلود", "assets/29293aa16b5d157f.webp"], ["د", "دجلة", "assets/721200ff52ed2e14.webp"], ["ذ", "ذهب", "assets/f242c6fde55c01d2.webp"], ["ر", "رافدين", "assets/8e0b19ae91fbae8a.webp"], ["ز", "زخرفة", "assets/ca8d66daad4234af.webp"], ["س", "سامراء", "assets/3b6c3cc850de0877.webp"], ["ش", "شموخ", "assets/cc34b39a507507f6.webp"], ["ص", "صقر", "assets/70d7488de46ef542.webp"], ["ض", "ضياء", "assets/2f2e4338dd35ecf7.webp"], ["ط", "طموح", "assets/088402a8ef5e411f.webp"], ["ظ", "ظلال", "assets/705220e637462ac5.webp"], ["ع", "عراق", "assets/917786ac6d5c3ba3.webp"], ["غ", "غيمة", "assets/7df8b8276c10b39d.webp"], ["ف", "فرات", "assets/8d6adf892294c5e4.webp"], ["ق", "قلم", "assets/f3ab55b12b753732.webp"], ["ك", "كرامة", "assets/1fe9ca6905aaa9e9.webp"], ["ل", "لغة", "assets/08d3d1f0006efc6c.webp"], ["م", "متنبي", "assets/40c88dcb6a96dc14.webp"], ["ن", "نخيل", "assets/ee0fbaeff949db21.webp"], ["ه", "هيبة", "assets/5c7ae61c53b9569f.webp"], ["و", "وفاء", "assets/7b3e77554a47a8d3.webp"], ["ي", "ياسمين", "assets/ef0f6f0f2e1c8be7.webp"]], "free": [["الراوي نسخ", "assets/7d1939d79f6cd663.webp", "assets/049e80bfa44dade0.ttf", "MOEALRAWI_Naskh_Swash_Bold.otf"], ["عناوين المجمّع", "assets/c233d13127f4b454.webp", "assets/8191f0ca0be18d46.ttf", "kfgqpc-ksa-heading.ttf"], ["نجوى", "assets/14f2d3639ac1e565.webp", "assets/61e03ff062bd420f.otf", "Najwa_Arabic_Regular.otf"], ["حزم", "assets/35a01752d30e98a2.webp", "assets/e62965211b89cbda.ttf", "sa-hazm-swash-bold.ttf"], ["عهود", "assets/64671e926df092a3.webp", "assets/83e108a918b58634.ttf", "sa-ohoud_fixed.ttf"], ["سلطان", "assets/3d4de4f6d47b0a45.webp", "assets/04b1fb4b12faa1a8.ttf", "sultan-display-regular.ttf"]], "trial": "assets/40d15605c6d2ff99.otf"},$=i=>document.getElementById(i);
+['mut','mal','qr'].forEach(k=>$(k).src=D[k]);
+D.L.forEach(([l,w,src],i)=>{const b=document.createElement('button');b.textContent=l;b.onclick=()=>{[...$('grid').children].forEach(x=>x.setAttribute('aria-pressed',x===b));$('word').src=src;$('word').alt=w};$('grid').append(b);if(!i)b.click()});
+D.free.forEach(([n,img,file,fn])=>{$('list').insertAdjacentHTML('beforeend',`<div class="free"><img src="${img}" alt="${n}">${file?`<a class="btn" download="${fn}" href="${file}">تحميل مجاني</a>`:'<small>التحميل قريبًا</small>'}</div>`)});
+$('list').insertAdjacentHTML('beforeend','<small>الراوي نسخ مبني على خط Amiri ومرخّص بموجب <a href="https://openfontlicense.org">SIL OFL 1.1</a>. © 2010-2022 The Amiri Project Authors.</small>');
+$('list').insertAdjacentHTML('afterbegin',`<div class="free"><div><img src="${D.name}" alt="خط محمد الراوي"><small>25,000 دينار عراقي</small></div><button type="button" class="buy" id="buy">شراء</button></div>`);
+$('buy').onclick=()=>{$('n').textContent=1;$('buy').textContent='في السلة ✓';$('pay').classList.add('on');$('pay').scrollIntoView()};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('card').textContent);$('copy').textContent='تم النسخ'}catch(e){$('copy').textContent='انسخ الرقم يدويًا'}};
+$('pay').onsubmit=async e=>{const f=e.target;if(ORDER_EMAIL){f.action='https://formsubmit.co/'+ORDER_EMAIL;return}
+e.preventDefault();const file=f.attachment.files[0],data={files:[file],text:`طلب خط MOEALRAWI SWASH\nالإيميل: ${f.email.value}\nالدفع: ${f.method.value}`};
+if(navigator.canShare&&navigator.canShare(data)){try{await navigator.share(data);$('msg').textContent='تأكد أنك أرسلت الرسالة إلى محمد الراوي.'}catch(x){$('msg').textContent='لم يُرسل الطلب. حاول مرة ثانية.'}}
+else $('msg').textContent='لم يُرسل الطلب بعد. أرسل صورة التحويل وبريدك إلى حساب الانستغرام أسفل الصفحة.'};
+
+$('sz').oninput=e=>$('t').style.fontSize=e.target.value+'px';
+document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>$('t').style.color=b.dataset.c);
+document.querySelectorAll('.tilt').forEach(f=>{f.onpointermove=e=>{const r=f.getBoundingClientRect();f.style.transform=`perspective(800px) rotateY(${((e.clientX-r.left)/r.width-.5)*10}deg) rotateX(${(.5-(e.clientY-r.top)/r.height)*6}deg)`};f.onpointerleave=()=>f.style.transform='';
+f.querySelectorAll('.dot').forEach(d=>d.onclick=()=>{f.querySelectorAll('.dot').forEach(x=>x.classList.toggle('on',x===d));f.querySelector('figcaption').textContent=d.dataset.t})});
+[['محمد الراوي',D.trial],...D.free.map(f=>[f[0],f[2]])].forEach(([n,u],i)=>{const fam='T'+i,b=document.createElement('button');b.type='button';b.textContent=n;document.fonts.add(new FontFace(fam,`url(${u})`));
+b.onclick=()=>{$('t').style.fontFamily=fam;[...$('fonts').children].forEach(x=>x.setAttribute('aria-pressed',x===b))};$('fonts').append(b);if(!i)b.click()});
+</script></body></html>
