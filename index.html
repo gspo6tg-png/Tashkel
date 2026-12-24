@@ -3,6 +3,7 @@
 @font-face{font-family:J;src:url(assets/0994b6daa11de368.ttf)}
 :root{--m:#a52d38;--d:#741c27;--g:#e6be80;--c:#fff6e8}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
+html,body{overflow-x:hidden;width:100%}
 body{margin:0;background:var(--m);color:var(--c);font-family:J,Tahoma,sans-serif;line-height:1.9}
 nav{position:sticky;top:0;z-index:5;background:var(--d);display:flex;gap:16px;align-items:center;padding:8px 5%;flex-wrap:wrap}
 nav b{font-size:1.7rem;color:var(--g);margin-inline-end:auto}a{color:var(--g);text-decoration:none}
@@ -44,6 +45,56 @@ textarea{width:100%;background:none;border:0;border-bottom:1px dashed #e6be8088;
 #word{height:90px}.free .buy{width:104px;height:104px;flex:none}
 *,*::before,*::after{border-radius:0!important}
 #fonts button{background:none;color:var(--g);border:1px solid var(--g)}#fonts button[aria-pressed=true]{background:var(--g);color:var(--d)}
+
+/* ضبط الشاشات الصغيرة (الهاتف) */
+@media (max-width: 640px) {
+  nav {
+    gap: 8px 12px;
+    padding: 8px 4%;
+    justify-content: center;
+    font-size: 0.9rem;
+  }
+  nav b {
+    font-size: 1.25rem;
+    width: 100%;
+    text-align: center;
+    margin: 0;
+  }
+  section {
+    padding: 36px 5%;
+  }
+  h1 {
+    font-size: 1.6rem;
+    line-height: 1.5;
+  }
+  h2 {
+    font-size: 1.5rem;
+  }
+  .letters {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .letters button {
+    font-size: 1.15rem;
+    padding: 2px;
+  }
+  textarea {
+    font-size: 32px;
+    line-height: 1.6;
+  }
+  #add, .free .btn, .free .buy {
+    width: 84px;
+    height: 84px;
+    font-size: 0.85rem;
+  }
+  .free img {
+    height: 44px;
+    max-width: 55%;
+  }
+  .soc {
+    min-width: 100%;
+  }
+}
 </style></head><body>
 <nav><b>تشكيل</b><a href="#try">التجربة</a><a href="#letters">الحروف</a><a href="#free">الخطوط</a><a href="#story">الحكاية</a><a href="#free">السلة (<span id="n">0</span>)</a></nav>
 <section style="text-align:center"><div><h1 style="color:var(--g)">خطوط عربية من بلاد الرافدين</h1><p>خط مستوحى من العصر العباسي، يوم كانت بغداد وسامراء عاصمتي الحرف والعلم.</p><a class="btn" href="#free">اشترِ الخط</a></div></section>
